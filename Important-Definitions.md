@@ -17,6 +17,10 @@ there will be no CSS4, but there will be new versions of the individual modules 
 
 Fig 1.1 below illustrates this developmental path:
 
+![Fig 1.1: History of CSS](https://github.com/RHieger/css-complete-guide/blob/master/wikiAssets/css-history.png) 
+
+##### Fig. 1.1 A Brief History of CSS . 
+
 ***
 
 ***
