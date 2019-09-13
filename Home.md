@@ -10,19 +10,19 @@ Scharzmüller and Manuel Lorenz, and hosted on Udemy.com, is comprised.
 
 As I progress through the course, I will be posting various resources in this Wiki, as follows:
 
-### [Important Definitions](https://github.com/RHieger/node-js-complete-guide/wiki/Important-Definitions)  
+### [Important Definitions](https://github.com/RHieger/css-complete-guide/wiki/Important-Definitions)  
 
 This page contains definitions of key terms covered throughout the course.
 
-### [Resources](https://github.com/RHieger/node-js-complete-guide/wiki/Resources)  
+### [Resources](https://github.com/RHieger/css-complete-guide/wiki/Resources)  
 
 This page contains links to useful study resources for topics covered in the course.
 
-### [Tutorials](https://github.com/RHieger/node-js-complete-guide/wiki/Tutorials)  
+### [Tutorials](https://github.com/RHieger/css-complete-guide/wiki/Tutorials)  
 
 This page contains links to tutorials that further explore topics covered in the course.
 
-### [Tools](https://github.com/RHieger/node-js-complete-guide/wiki/Tools)  
+### [Tools](https://github.com/RHieger/css-complete-guide/wiki/Tools)  
 
 This page contains links to tools useful in Node.js development.
 
