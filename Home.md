@@ -28,4 +28,4 @@ This page contains links to tools useful in Node.js development.
 
 ***
 
-[Return to Repository Index](https://github.com/RHieger/node-js-complete-guide)
+[Return to Repository Index](https://github.com/RHieger/css-complete-guide)
