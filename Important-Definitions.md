@@ -26,7 +26,9 @@ Fig 1.1 below illustrates this developmental path:
 Fig 1.2 below illustrates the outline of this course and features different tracks the student can
 take as opposed to going through all sections of the course:
 
+![Fig. 1.2 Course Outline and Study Tracks](https://github.com/RHieger/css-complete-guide/blob/master/wikiAssets/course-outline.png)  
 
+##### Fig 1.1: Course Outline and Study Tracks
 
 ***
 
