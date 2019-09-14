@@ -8,6 +8,10 @@ This page contains links to study resources relevant to the course, as follows:
 
 [History of HTML and CSS | Amy Hissom](http://amyhissom.com/HTML5-CSS3/history.html) 
 
+## Official Web Standards Documentation
+
+[All Standards and Drafts | W3C](https://www.w3.org/TR/#tr_Cascading_Style_Sheets__CSS__Working_Group)  
+
 
 
 ***
