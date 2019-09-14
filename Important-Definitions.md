@@ -21,6 +21,13 @@ Fig 1.1 below illustrates this developmental path:
 
 ##### Fig. 1.1 A Brief History of CSS . 
 
+### Section 1, Lecture 4: Course Outline  
+
+Fig 1.2 below illustrates the outline of this course and features different tracks the student can
+take as opposed to going through all sections of the course:
+
+
+
 ***
 
 ***
