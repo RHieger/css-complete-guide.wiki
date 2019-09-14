@@ -36,7 +36,9 @@ take as opposed to going through all sections of the course:
 
 Fig 2.1 below illustrates the concepts covered in Section 2 of the course:
 
+![Fig 2.1: Concepts Covered in Section 2](https://github.com/RHieger/css-complete-guide/blob/master/wikiAssets/section-2-topics.png)  
 
+##### Fig 2.1: Topics Covered in Section 2
 
 ***
 
