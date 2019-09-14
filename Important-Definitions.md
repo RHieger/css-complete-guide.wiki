@@ -32,6 +32,12 @@ take as opposed to going through all sections of the course:
 
 ***
 
+### Section 2, Lecture 11: Module Introduction  
+
+Fig 2.1 below illustrates the concepts covered in Section 2 of the course:
+
+
+
 ***
 
 [Return to Wiki Home](https://github.com/RHieger/css-complete-guide/wiki)
